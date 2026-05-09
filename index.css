@@ -1,0 +1,32 @@
+@import url("https://p.typekit.net/p.css?s=1&k=yom7ylq&ht=tk&f=372&a=408472178&app=typekit&e=css");
+
+@font-face {
+font-family:"hvd-rowdy";
+src:url("https://use.typekit.net/af/c0bd4a/00000000000000007735da77/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("https://use.typekit.net/af/c0bd4a/00000000000000007735da77/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("https://use.typekit.net/af/c0bd4a/00000000000000007735da77/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+.tk-hvd-rowdy { font-family: "hvd-rowdy",sans-serif; }
+body{
+    text-align: center;
+    color: #1a1a1a;
+    background-color: #e4e2dd;
+    font-family:"hvd-rowdy";
+    src:url("https://use.typekit.net/af/c0bd4a/00000000000000007735da77/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("https://use.typekit.net/af/c0bd4a/00000000000000007735da77/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("https://use.typekit.net/af/c0bd4a/00000000000000007735da77/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+    font-display:auto;font-style:normal;font-weight:0;font-stretch:normal;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    text-align: right;
+    padding: 1cm;
+    color: #1a1a1a;
+    margin: auto;
+}
+img {
+    height: auto;
+}
+a{
+    color: #1a1a1a;
+    text-decoration: none;
+}
